@@ -1,0 +1,6 @@
+# Exercices d'Analyse - 2ème BAC SM
+
+## Exercices sur la Continuité
+
+1. Étudier la continuité de la fonction f(x) en x0 = ...
+2. Montrer que l'équation g(x) = 0 admet une unique solution...

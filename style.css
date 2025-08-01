@@ -1,0 +1,169 @@
+:root {
+    --primary-color: #005A9C; /* A deep, professional blue */
+    --secondary-color: #FDB813; /* A vibrant accent yellow/gold */
+    --light-gray: #f8f9fa;
+    --dark-gray: #343a40;
+    --text-color: #212529;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    line-height: 1.7;
+}
+
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.navbar-brand img {
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: scale(1.1) rotate(-5deg);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0, 90, 156, 0.7), rgba(0, 90, 156, 0.7)), url('https://images.unsplash.com/photo-1509228468518-180dd4864904?q=80&w=2070&auto=format&fit=crop') no-repeat center center;
+    background-size: cover;
+    height: 60vh;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    font-size: 3.5rem;
+}
+
+.level-card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.level-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.level-card .btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: background-color 0.2s ease;
+}
+
+.level-card .btn-primary:hover {
+    background-color: #004a80;
+}
+
+#founder img {
+    border: 7px solid white;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+footer {
+    background-color: var(--dark-gray) !important;
+}
+
+footer a {
+    color: var(--secondary-color) !important;
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: white !important;
+    text-decoration: none;
+}
+
+/* Course Page Styling */
+.list-group-item-action {
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.chapter-nav .nav-link {
+    color: var(--primary-color);
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.chapter-nav .nav-link.active {
+    color: var(--primary-color);
+    border-bottom-color: var(--secondary-color);
+}
+
+.course-content {
+    background-color: #fff;
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    margin-top: 2rem;
+}
+
+/* Markdown Content Styling */
+.tab-pane h1, .tab-pane h2, .tab-pane h3 {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--light-gray);
+    padding-bottom: 0.5rem;
+}
+
+.tab-pane code {
+    background-color: #e9ecef;
+    color: #c7254e;
+    padding: .2rem .4rem;
+    border-radius: .2rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.tab-pane pre {
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+}
+
+.tab-pane pre code {
+    background-color: transparent;
+    color: inherit;
+    padding: 0;
+    border-radius: 0;
+}
+
+.tab-pane ul, .tab-pane ol {
+    padding-left: 2rem;
+}
+
+.tab-pane blockquote {
+    border-left: 5px solid var(--secondary-color);
+    padding-left: 1rem;
+    margin-left: 0;
+    font-style: italic;
+    color: #6c757d;
+}
+
+
+/* Style for blurred effect on chapter list */
+.chapters-container {
+    position: relative;
+}
+
+.chapters-container::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(to top, rgba(255, 255, 255, 1), rgba(255, 255, 255, 0));
+    pointer-events: none;
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
